@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.png
+*_log.txt
+*_debug.png
+*_cache.json
+*_cache/
+anipeek_cache/
+anisort_cache.json
+aniguard_log.txt
